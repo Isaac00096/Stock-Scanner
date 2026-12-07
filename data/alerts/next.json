@@ -1,6 +1,27 @@
 {
- "generated_utc": "2026-12-06 18:44",
- "alerts": [],
+ "generated_utc": "2026-12-07 23:49",
+ "alerts": [
+  {
+   "event": "NZ central bank (RBNZ) rate decision",
+   "decision_sa": "Wed 09 Dec 2026 03:00",
+   "pair": "NZD/USD",
+   "open_both_sa": "Tue 08 Dec 22:00",
+   "close_by_sa": "Thu 10 Dec 03:00",
+   "price_now": 0.5399,
+   "normal_day_pips": 33,
+   "stop_pips": 33,
+   "target_pips": 66,
+   "buy_stop_at": 0.5366,
+   "buy_target_at": 0.5465,
+   "sell_stop_at": 0.5432,
+   "sell_target_at": 0.5333,
+   "risk_zar_per_side_001": 57,
+   "worst_case_zar_001": 115,
+   "win_zar_if_target_001": 57,
+   "evidence": "best tested: 14 NZ decisions, avg about +R26 per straddle, worst -R53, luck test 2.8",
+   "alternative": "AUD/NZD: open at the announcement, stop 0.75 day, target 3x stop"
+  }
+ ],
  "next_events": [
   "NZ central bank (RBNZ) rate decision: Wed 09 Dec 2026 03:00 SA time (NZD/USD)",
   "US Fed rate decision: Wed 09 Dec 2026 21:00 SA time (AUD/USD)",
