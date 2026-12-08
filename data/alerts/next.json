@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07 23:49",
+ "generated_utc": "2026-12-08 21:57",
  "alerts": [
   {
    "event": "NZ central bank (RBNZ) rate decision",
@@ -7,19 +7,39 @@
    "pair": "NZD/USD",
    "open_both_sa": "Tue 08 Dec 22:00",
    "close_by_sa": "Thu 10 Dec 03:00",
-   "price_now": 0.5399,
+   "price_now": 0.54133,
    "normal_day_pips": 33,
    "stop_pips": 33,
    "target_pips": 66,
-   "buy_stop_at": 0.5366,
-   "buy_target_at": 0.5465,
-   "sell_stop_at": 0.5432,
-   "sell_target_at": 0.5333,
+   "buy_stop_at": 0.53803,
+   "buy_target_at": 0.54793,
+   "sell_stop_at": 0.54463,
+   "sell_target_at": 0.53473,
    "risk_zar_per_side_001": 57,
    "worst_case_zar_001": 115,
    "win_zar_if_target_001": 57,
    "evidence": "best tested: 14 NZ decisions, avg about +R26 per straddle, worst -R53, luck test 2.8",
    "alternative": "AUD/NZD: open at the announcement, stop 0.75 day, target 3x stop"
+  },
+  {
+   "event": "US Fed rate decision",
+   "decision_sa": "Wed 09 Dec 2026 21:00",
+   "pair": "AUD/USD",
+   "open_both_sa": "Wed 09 Dec 20:55",
+   "close_by_sa": "Thu 10 Dec 21:00",
+   "price_now": 0.65811,
+   "normal_day_pips": 41,
+   "stop_pips": 31,
+   "target_pips": 62,
+   "buy_stop_at": 0.65501,
+   "buy_target_at": 0.66431,
+   "sell_stop_at": 0.66121,
+   "sell_target_at": 0.65191,
+   "risk_zar_per_side_001": 54,
+   "worst_case_zar_001": 108,
+   "win_zar_if_target_001": 54,
+   "evidence": "weaker evidence: 16 Fed decisions, avg about +R10 per straddle, worst -R57, luck test 1.2",
+   "alternative": "NZD/USD: stop 0.75 day, target 3x stop"
   }
  ],
  "next_events": [
